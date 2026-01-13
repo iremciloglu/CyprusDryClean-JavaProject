@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="dryclean.panels.MainPanel">
+  <grid id="27dc6" binding="MainPanel" layout-manager="GridLayoutManager" row-count="16" column-count="2" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="500" height="538"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <component id="b179e" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Arial" style="1"/>
+          <text value="&quot;Welcome to CyprusDryClean Management System! "/>
+        </properties>
+      </component>
+      <vspacer id="7755">
+        <constraints>
+          <grid row="1" column="1" row-span="15" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+        </constraints>
+      </vspacer>
+      <component id="ff82" class="javax.swing.JButton" binding="addEmployeeButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Add Employee"/>
+        </properties>
+      </component>
+      <component id="75850" class="javax.swing.JButton" binding="deleteEmployeeButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Delete Employee"/>
+        </properties>
+      </component>
+      <component id="a73c8" class="javax.swing.JButton" binding="listAllEmployeesButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="List All Employees"/>
+        </properties>
+      </component>
+      <component id="8c2e6" class="javax.swing.JButton" binding="listEmployeeDetailsButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="List Employee Details"/>
+        </properties>
+      </component>
+      <component id="a2793" class="javax.swing.JButton" binding="compareTwoCustomersLiabilitiesButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Compare two Customers Liabilities"/>
+        </properties>
+      </component>
+      <component id="3f08" class="javax.swing.JButton" binding="addCustomerButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Add Customer"/>
+        </properties>
+      </component>
+      <component id="9f4b6" class="javax.swing.JButton" binding="addHealthInspectionButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Add Health Inspection"/>
+        </properties>
+      </component>
+      <component id="230e" class="javax.swing.JButton" binding="addSubscriptionButton" custom-create="true">
+        <constraints>
+          <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Add Subscription to a Customer"/>
+        </properties>
+      </component>
+      <component id="14009" class="javax.swing.JButton" binding="getCustomerOrderTotalButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Get Customer Order Total Cost"/>
+        </properties>
+      </component>
+      <component id="ceb9" class="javax.swing.JButton" binding="getCustomerOrderDetailsButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Get Customer Order Details"/>
+        </properties>
+      </component>
+      <component id="8e8d1" class="javax.swing.JButton" binding="addOrderButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Add Order"/>
+        </properties>
+      </component>
+      <component id="6dd7f" class="javax.swing.JButton" binding="listAllCustomersButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="List All Customers"/>
+        </properties>
+      </component>
+      <component id="96b53" class="javax.swing.JButton" binding="getCustomerDetailsButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Get Customer Details"/>
+        </properties>
+      </component>
+      <component id="8e786" class="javax.swing.JButton" binding="deleteCustomerButton" custom-create="true" default-binding="true">
+        <constraints>
+          <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Delete Customer"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
